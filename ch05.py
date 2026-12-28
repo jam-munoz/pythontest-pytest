@@ -22,8 +22,7 @@ def test_start_from_todo(cards_db):
     card = cards_db.get_card(index)
     assert card.state == "in prog"
 
-
-# # 2. Write a test_start() function that uses function parametrization to test the three test cases.
+# 2. Write a test_start() function that uses function parametrization to test the three test cases.
 @pytest.mark.parametrize("start_state", ["in prog", "done", "todo"])
 def test_start_func_param(cards_db, start_state):
     index = cards_db.add_card(Card("test", state=start_state))
